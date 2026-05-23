@@ -1,0 +1,4 @@
+line,error,row
+2,Duplicate Roll_No,"{'Roll_No': '101', 'Name': 'John', 'Age': '20', 'Mid1_Marks': '15', 'Mid2_Marks': '18', 'Quiz_Marks': '8', 'Final_Marks': '40', 'Attendance_%': '95'}"
+3,Duplicate Roll_No,"{'Roll_No': '102', 'Name': 'Sara', 'Age': '19', 'Mid1_Marks': '14', 'Mid2_Marks': '16', 'Quiz_Marks': '9', 'Final_Marks': '42', 'Attendance_%': '85'}"
+4,Duplicate Roll_No,"{'Roll_No': '103', 'Name': 'Alex', 'Age': '21', 'Mid1_Marks': '12', 'Mid2_Marks': '17', 'Quiz_Marks': '7', 'Final_Marks': '39', 'Attendance_%': '75'}"

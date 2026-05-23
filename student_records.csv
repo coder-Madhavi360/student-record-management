@@ -1,0 +1,17 @@
+Roll_No,Name,Branch,Year,Gender,Age,Attendance_%,Mid1_Marks,Mid2_Marks,Quiz_Marks,Final_Marks,Total_Marks,Grade
+1,John Doe,CSE,2,Male,20,85,78,82,90,88,338,B
+2,Jane Smith,ECE,3,Female,21,92,88,89,84,91,352,A
+11,David,AIDS,2,Male,20,80,70,75,65,70,280.0,A
+5,Charlie Brown,EE,2,Male,20,80,60,62,70,65,257,D
+6,Eve Davis,CSE,3,Female,21,93,85,88,90,87,350,A
+7,Frank Miller,IT,1,Male,18,78,55,60,58,63,236,F
+8,Grace Lee,CE,2,Female,20,85,75,78,80,77,310,B
+9,Hank Wilson,ME,4,Male,22,90,92,88,91,90,361,A
+10,Ivy Clark,EE,3,Female,21,82,68,65,70,68,271,C
+12,Steve Rogers,ME,3,Male,22,85.0,80.0,79.0,90.0,85.0,334.0,A
+13,Linda Carter,EE,2,Female,21,88.0,80.0,80.0,85.0,90.0,335.0,A
+15,Bad Age,ME,3,Male,-1,85.0,80.0,79.0,90.0,85.0,334.0,A
+16,Bad Marks,EE,2,Female,21,88.0,-10.0,80.0,85.0,90.0,245.0,A
+101,John,,,,20,95.0,15.0,18.0,8.0,40.0,81.0,B
+102,Sara,,,,19,85.0,14.0,16.0,9.0,42.0,81.0,B
+103,Alex,,,,21,75.0,12.0,17.0,7.0,39.0,75.0,B

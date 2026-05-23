@@ -1,0 +1,5 @@
+Roll_No,Name,Branch,Year,Gender,Age,Attendance_%,Mid1_Marks,Mid2_Marks,Quiz_Marks,Final_Marks
+14,Bad Attendance,CSE,2,Female,20,150,85,87,88,92
+15,Bad Age,ME,3,Male,-1,85,80,79,90,85
+16,Bad Marks,EE,2,Female,21,88,-10,80,85,90
+17,Bad RollNo,CE,2,Male,20,80,75,78,80,77a
